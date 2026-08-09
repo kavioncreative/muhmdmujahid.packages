@@ -18,6 +18,14 @@ export const PricingCardItem: React.FC<PricingCardItemProps> = ({ pkg, onSelectP
           : 'bg-white/90 border border-neutral-200/90 hover:border-neutral-300 shadow-sm hover:shadow-md'
       }`}
     >
+      {/* Turnaround Time Badge on Top Edge */}
+      {pkg.turnAround && (
+        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-neutral-100 text-neutral-600 font-semibold text-[11px] px-3 py-1 rounded-full shadow-sm border border-neutral-200/90 flex items-center gap-1.5 whitespace-nowrap z-10">
+          <Clock className="w-3.5 h-3.5 text-neutral-500 shrink-0" />
+          <span>{pkg.turnAround.replace(' Turnaround', '')}</span>
+        </div>
+      )}
+
       {/* Badge for Best Seller */}
       {isBestSeller && (
         <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-neutral-900 text-amber-400 font-extrabold text-[11px] uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md flex items-center gap-1.5 border border-neutral-800">
@@ -28,36 +36,51 @@ export const PricingCardItem: React.FC<PricingCardItemProps> = ({ pkg, onSelectP
 
       <div>
         {/* Title & Subtitle */}
-        <div className="mb-4">
-          <div className="flex items-center justify-between">
-            <h3 className="text-xl sm:text-2xl font-bold text-neutral-900 tracking-tight">
-              {pkg.name}
-            </h3>
-            {pkg.turnAround && (
-              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-neutral-500 bg-neutral-100 px-2.5 py-1 rounded-md">
-                <Clock className="w-3 h-3 text-neutral-400" />
-                {pkg.turnAround.replace(' Turnaround', '')}
-              </span>
-            )}
-          </div>
+        <div className="mb-4 text-center">
+          <h3 className="text-xl sm:text-2xl font-bold text-neutral-900 tracking-tight">
+            {pkg.name}
+          </h3>
           <p className="text-xs font-semibold text-neutral-500 uppercase tracking-wider mt-1">
             {pkg.subtitle}
           </p>
         </div>
 
         {/* Price Presentation */}
-        <div className="mb-5 pb-5 border-b border-neutral-100">
-          <div className="flex items-baseline gap-1">
+        <div className="mb-5 pb-5 border-b border-neutral-100 text-center">
+          <div className="flex items-baseline justify-center gap-1">
             <span className="text-4xl sm:text-5xl font-extrabold text-neutral-900 tracking-tight">
               {pkg.currency}{pkg.price}
             </span>
             <span className="text-xs font-medium text-neutral-500 uppercase tracking-widest">
-              USD / Flat Fee
+              USD
             </span>
           </div>
-          <p className="text-xs text-neutral-600 mt-2.5 leading-relaxed min-h-[2.5rem]">
+          <p className="text-xs text-neutral-600 mt-2.5 leading-relaxed min-h-[2.5rem] text-center">
             {pkg.description}
           </p>
+        </div>
+
+        {/* Timeline & Turnaround Section */}
+        <div className="bg-neutral-50 border border-neutral-200/80 rounded-xl p-3.5 mb-6 space-y-2.5">
+          <div>
+            <div className="flex items-center gap-1.5 text-xs font-bold text-neutral-900 uppercase tracking-wider">
+              <Clock className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+              <span>TURNAROUND TIME: {pkg.turnaroundTime}</span>
+            </div>
+            <p className="text-[10px] sm:text-[10.5px] text-neutral-500 leading-tight mt-0.5 pl-5">
+              Turnaround Time: Design updates are delivered within this timeframe.
+            </p>
+          </div>
+
+          <div className="pt-2 border-t border-neutral-200/70">
+            <div className="flex items-center gap-1.5 text-xs font-bold text-neutral-900 uppercase tracking-wider">
+              <Clock className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+              <span>PROJECT COMPLETION: {pkg.projectCompletionTime}</span>
+            </div>
+            <p className="text-[10px] sm:text-[10.5px] text-neutral-500 leading-tight mt-0.5 pl-5">
+              Project Completion: Estimated time to complete the full project.
+            </p>
+          </div>
         </div>
 
         {/* Feature List */}

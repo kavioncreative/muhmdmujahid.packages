@@ -302,10 +302,7 @@ export const ComparisonTable: React.FC<ComparisonTableProps> = ({ onSelectPackag
         </div>
 
         {/* Bottom Helper Notice */}
-        <div className="p-4 bg-neutral-50 border-t border-neutral-200 text-center text-xs text-neutral-500 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>
-            💡 All packages include 100% vector master files & complete commercial usage rights upon final delivery.
-          </span>
+        <div className="p-4 bg-neutral-50 border-t border-neutral-200 text-center text-xs text-neutral-500 flex items-center justify-center">
           <a href="#faq" className="font-bold text-neutral-900 hover:underline flex items-center gap-1">
             <span>Read Revision & Copyright FAQs</span>
             <ChevronRight className="w-3.5 h-3.5" />

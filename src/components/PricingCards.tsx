@@ -14,7 +14,7 @@ export const PricingCards: React.FC<PricingCardsProps> = ({ onSelectPackage }) =
         <h2 className="text-[17px] sm:text-3xl md:text-4xl font-bold text-neutral-900 tracking-[0.015em] leading-[1.15] mb-3 uppercase w-[265px] sm:w-auto mx-auto pl-0">
           Choose the Right Package for Your Brand
         </h2>
-        <p className="text-[12px] sm:text-base text-neutral-600 font-normal leading-relaxed">
+        <p className="text-[12px] sm:text-base text-neutral-600 font-normal leading-relaxed max-w-xl mx-auto text-center">
           From a professional logo to a complete brand launch system, choose the level of creative support that fits your needs.
         </p>
       </div>

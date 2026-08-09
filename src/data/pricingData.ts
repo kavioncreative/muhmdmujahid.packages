@@ -11,6 +11,8 @@ export interface PricingPackage {
   bestFor: string;
   ctaText: string;
   turnAround: string;
+  turnaroundTime: string;
+  projectCompletionTime: string;
 }
 
 export interface GrandSlamCategory {
@@ -44,12 +46,14 @@ export interface ComparisonRow {
 export const PRIMARY_PACKAGES: PricingPackage[] = [
   {
     id: 'starter',
-    name: 'Starter',
+    name: 'STARTER',
     subtitle: 'Essential Logo',
     description: 'For businesses that need a clean, custom logo to get started.',
     price: 10,
     currency: '$',
-    turnAround: '4–5 Days Turnaround',
+    turnAround: '3 Days Turnaround',
+    turnaroundTime: '3 DAYS',
+    projectCompletionTime: '10 DAYS',
     bestFor: 'New businesses, personal projects, or clients who only need a basic logo to get started.',
     ctaText: 'Get Started',
     features: [
@@ -57,17 +61,18 @@ export const PRIMARY_PACKAGES: PricingPackage[] = [
       '4 Revision Rounds',
       'High-Quality Logo Design',
       'Transparent PNG File',
-      '4–5 Days Turnaround',
     ],
   },
   {
     id: 'professional',
-    name: 'Professional',
+    name: 'PROFESSIONAL',
     subtitle: 'Logo + Social Launch Kit',
     description: 'For businesses that want more creative options and essential launch assets.',
     price: 30,
     currency: '$',
-    turnAround: '4–5 Days Turnaround',
+    turnAround: '2 Days Turnaround',
+    turnaroundTime: '2 DAYS',
+    projectCompletionTime: '12 DAYS',
     bestFor: 'Businesses that want more creative exploration and a ready-to-use logo for their social presence.',
     ctaText: 'Get Started',
     features: [
@@ -78,17 +83,18 @@ export const PRIMARY_PACKAGES: PricingPackage[] = [
       'AI + PDF Source Files',
       'Facebook Profile Picture',
       'Facebook Cover Image',
-      '4–5 Days Turnaround',
     ],
   },
   {
     id: 'brand-identity',
-    name: 'Brand Identity',
+    name: 'BRAND IDENTITY',
     subtitle: 'Complete Visual Identity Foundation',
     description: 'For businesses ready to build a consistent, professional visual presence.',
     price: 70,
     currency: '$',
-    turnAround: '48–72 Hours Turnaround',
+    turnAround: '2 Days Turnaround',
+    turnaroundTime: '2 DAYS',
+    projectCompletionTime: '15 DAYS',
     bestFor: 'Businesses ready to move beyond a logo and establish a more complete, professional brand presence.',
     ctaText: 'Get Started',
     features: [
@@ -100,7 +106,6 @@ export const PRIMARY_PACKAGES: PricingPackage[] = [
       'Facebook Cover Image',
       'Professional Business Card Design',
       'Professional Letterhead Design',
-      '48–72 Hours Turnaround',
     ],
   },
 ];
@@ -111,7 +116,7 @@ export const GRAND_SLAM_OFFER: GrandSlamData = {
   price: 899,
   currency: '$',
   supportingStatement: 'For businesses that want their brand identity, social presence, content templates, stationery, and website designed as one cohesive system.',
-  ctaText: 'Choose Grand Slam',
+  ctaText: 'Get Started with Grand Slam ($899)',
   microcopy: 'Complete brand system. One streamlined creative process.',
   categories: [
     {
@@ -196,6 +201,7 @@ export const GRAND_SLAM_OFFER: GrandSlamData = {
       number: '07',
       title: 'PRIORITY CREATIVE PROCESS',
       items: [
+        'PROJECT COMPLETION: 20 DAYS',
         'First creative directions within 24 hours',
         'Priority project handling',
         'Direct communication throughout the project',
@@ -378,12 +384,20 @@ export const COMPARISON_ROWS: ComparisonRow[] = [
     grandSlam: true,
   },
   {
-    feature: 'Initial Concepts Turnaround',
+    feature: 'Turnaround Time',
     category: 'Digital Systems & Turnaround',
-    starter: '4–5 Days',
-    bestSeller: '4–5 Days',
-    completeBrand: '48–72 Hours',
+    starter: '3 Days',
+    bestSeller: '2 Days',
+    completeBrand: '2 Days',
     grandSlam: '24 Hours',
+  },
+  {
+    feature: 'Project Completion Timeline',
+    category: 'Digital Systems & Turnaround',
+    starter: '10 Days',
+    bestSeller: '12 Days',
+    completeBrand: '15 Days',
+    grandSlam: '20 Days',
   },
 ];
 

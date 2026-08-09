@@ -14,7 +14,7 @@ export const PricingHero: React.FC = () => {
         </h1>
 
         {/* Supporting text */}
-        <p className="text-[12px] sm:text-base text-neutral-600 font-normal leading-relaxed max-w-2xl mx-auto mb-6 sm:mb-8">
+        <p className="text-[12px] sm:text-base text-neutral-600 font-normal leading-relaxed max-w-2xl mx-auto mb-6 sm:mb-8 text-center w-[275px] sm:w-auto">
           You can lose potential customers before they ever contact you. When your branding feels inconsistent across your logo, social media, website, and marketing, people may question how established or trustworthy your business is. And when they don't feel confident in your brand, they may simply choose someone else. I create cohesive brand identities that make every customer touchpoint look professional, credible, and built to earn trust.
         </p>
 

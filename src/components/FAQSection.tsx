@@ -24,7 +24,7 @@ export const FAQSection: React.FC<FAQSectionProps> = () => {
         <h2 className="text-[17px] sm:text-3xl font-bold text-neutral-900 tracking-[0.015em] leading-[1.15] mb-2 uppercase">
           Frequently Asked Questions
         </h2>
-        <p className="text-[12px] sm:text-sm text-neutral-600">
+        <p className="text-[12px] sm:text-sm text-neutral-600 max-w-xl mx-auto text-center">
           Everything you need to know about my design process, turnaround times, vector deliverables, and ordering.
         </p>
       </div>
